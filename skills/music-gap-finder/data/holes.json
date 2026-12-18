@@ -1,0 +1,3204 @@
+[
+ {
+  "hole": 1,
+  "x": 9.353,
+  "y": -1.264,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Pakeeza",
+    "artist": "Zubeen Garg",
+    "year": 2013,
+    "genres": [],
+    "d": 0.689
+   },
+   {
+    "title": "Reggaeton Reloaded Version 2.5",
+    "artist": "Big Boy",
+    "year": 2006,
+    "genres": [
+     "hip-hop",
+     "reggaeton"
+    ],
+    "d": 0.729
+   },
+   {
+    "title": "Megamix",
+    "artist": "Big Boy",
+    "year": 1999,
+    "genres": [],
+    "d": 0.733
+   },
+   {
+    "title": "Que Vayas Con Dios",
+    "artist": "Big Boy",
+    "year": 1994,
+    "genres": [],
+    "d": 0.737
+   },
+   {
+    "title": "He Chocado Con La Vida",
+    "artist": "Big Boy",
+    "year": 1997,
+    "genres": [],
+    "d": 0.738
+   },
+   {
+    "title": "Mr. Big",
+    "artist": "Big Boy",
+    "year": 1993,
+    "genres": [],
+    "d": 0.743
+   },
+   {
+    "title": "Mis Ojos Lloran Por Ti",
+    "artist": "Big Boy",
+    "year": 1996,
+    "genres": [],
+    "d": 0.746
+   },
+   {
+    "title": "Dando Candela",
+    "artist": "Big Boy",
+    "year": 2003,
+    "genres": [],
+    "d": 0.748
+   },
+   {
+    "title": "Big Impact",
+    "artist": "Big Boy",
+    "year": 1999,
+    "genres": [],
+    "d": 0.751
+   },
+   {
+    "title": "Virus",
+    "artist": "Big Boy",
+    "year": 2000,
+    "genres": [
+     "hip-hop",
+     "reggaeton",
+     "dancehall"
+    ],
+    "d": 0.766
+   },
+   {
+    "title": "Piya Basanti",
+    "artist": "Sultan Khan",
+    "year": 2000,
+    "genres": [],
+    "d": 0.783
+   },
+   {
+    "title": "Khuda Kay Liye",
+    "artist": "various artists",
+    "year": 2007,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.795
+   }
+  ]
+ },
+ {
+  "hole": 2,
+  "x": 8.892,
+  "y": -1.9,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Estoy Loca",
+    "artist": "Ashley",
+    "year": 2003,
+    "genres": [],
+    "d": 0.638
+   },
+   {
+    "title": "Yo Soy la Bomba",
+    "artist": "Ashley",
+    "year": 1997,
+    "genres": [
+     "merengue"
+    ],
+    "d": 0.64
+   },
+   {
+    "title": "El poder de las mujeres",
+    "artist": "Ashley",
+    "year": 2000,
+    "genres": [
+     "merengue"
+    ],
+    "d": 0.651
+   },
+   {
+    "title": "Sabor a dulce",
+    "artist": "Ashley",
+    "year": 1999,
+    "genres": [
+     "merengue"
+    ],
+    "d": 0.651
+   },
+   {
+    "title": "Oro Merenguero",
+    "artist": "Ashley",
+    "year": 1999,
+    "genres": [
+     "merengue"
+    ],
+    "d": 0.654
+   },
+   {
+    "title": "Yo Soy La Reina",
+    "artist": "Ashley",
+    "year": 1997,
+    "genres": [
+     "merengue"
+    ],
+    "d": 0.658
+   },
+   {
+    "title": "Megamix",
+    "artist": "Big Boy",
+    "year": 1999,
+    "genres": [],
+    "d": 0.667
+   },
+   {
+    "title": "Que Vayas Con Dios",
+    "artist": "Big Boy",
+    "year": 1994,
+    "genres": [],
+    "d": 0.673
+   },
+   {
+    "title": "He Chocado Con La Vida",
+    "artist": "Big Boy",
+    "year": 1997,
+    "genres": [],
+    "d": 0.685
+   },
+   {
+    "title": "Reggaeton Reloaded Version 2.5",
+    "artist": "Big Boy",
+    "year": 2006,
+    "genres": [
+     "hip-hop",
+     "reggaeton"
+    ],
+    "d": 0.687
+   },
+   {
+    "title": "Mr. Big",
+    "artist": "Big Boy",
+    "year": 1993,
+    "genres": [],
+    "d": 0.688
+   },
+   {
+    "title": "Big Impact",
+    "artist": "Big Boy",
+    "year": 1999,
+    "genres": [],
+    "d": 0.692
+   }
+  ]
+ },
+ {
+  "hole": 3,
+  "x": 1.135,
+  "y": 0.094,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Jesus and Me: The Collection",
+    "artist": "Glen Campbell",
+    "year": 1996,
+    "genres": [
+     "contemporary Christian music"
+    ],
+    "d": 0.597
+   },
+   {
+    "title": "Home at Last",
+    "artist": "Glen Campbell",
+    "year": 1997,
+    "genres": [
+     "contemporary Christian music"
+    ],
+    "d": 0.599
+   },
+   {
+    "title": "Love Is the Answer",
+    "artist": "Glen Campbell",
+    "year": 2004,
+    "genres": [],
+    "d": 0.6
+   },
+   {
+    "title": "Rhinestone Cowboy Live, on the Air & in the Studio",
+    "artist": "Glen Campbell",
+    "year": 2005,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.6
+   },
+   {
+    "title": "Arkansas",
+    "artist": "Glen Campbell",
+    "year": 1975,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.601
+   },
+   {
+    "title": "Words and Music",
+    "artist": "Glen Campbell",
+    "year": 2006,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.601
+   },
+   {
+    "title": "Classic Campbell",
+    "artist": "Glen Campbell",
+    "year": 2006,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.601
+   },
+   {
+    "title": "The Glen Campbell Collection",
+    "artist": "Glen Campbell",
+    "year": 1978,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.603
+   },
+   {
+    "title": "The Good Time Songs of Glen Campbell",
+    "artist": "Glen Campbell",
+    "year": 1973,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.603
+   },
+   {
+    "title": "Limited Collector's Edition",
+    "artist": "Glen Campbell",
+    "year": 1970,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.604
+   },
+   {
+    "title": "Southern Nights/Basic",
+    "artist": "Glen Campbell",
+    "year": 2003,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.604
+   },
+   {
+    "title": "United We Stand",
+    "artist": "Glen Campbell",
+    "year": 1995,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.604
+   }
+  ]
+ },
+ {
+  "hole": 4,
+  "x": 7.173,
+  "y": 8.114,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Green Hills of Earth",
+    "artist": "The Mother Hips",
+    "year": 2001,
+    "genres": [
+     "alternative rock"
+    ],
+    "d": 0.582
+   },
+   {
+    "title": "Get Lost",
+    "artist": "The Huntingtons",
+    "year": 1999,
+    "genres": [],
+    "d": 0.588
+   },
+   {
+    "title": "Songs in the Key of You",
+    "artist": "The Huntingtons",
+    "year": 2001,
+    "genres": [
+     "pop-punk"
+    ],
+    "d": 0.588
+   },
+   {
+    "title": "Rock 'n' Roll Habits for the New Wave",
+    "artist": "The Huntingtons",
+    "year": 2001,
+    "genres": [],
+    "d": 0.589
+   },
+   {
+    "title": "Plastic Surgery",
+    "artist": "The Huntingtons",
+    "year": 2000,
+    "genres": [],
+    "d": 0.59
+   },
+   {
+    "title": "Growing Up Is No Fun: The Standards '95–'05",
+    "artist": "The Huntingtons",
+    "year": 2005,
+    "genres": [],
+    "d": 0.591
+   },
+   {
+    "title": "1-2-3-4!: The Complete Early Years Remastered",
+    "artist": "The Huntingtons",
+    "year": 2010,
+    "genres": [],
+    "d": 0.591
+   },
+   {
+    "title": "Pacific Dust",
+    "artist": "The Mother Hips",
+    "year": 2009,
+    "genres": [
+     "alternative rock"
+    ],
+    "d": 0.601
+   },
+   {
+    "title": "Everybody Knows This Is Nowhere",
+    "artist": "The Mother Hips",
+    "year": 2009,
+    "genres": [
+     "alternative rock"
+    ],
+    "d": 0.604
+   },
+   {
+    "title": "Later Days",
+    "artist": "The Mother Hips",
+    "year": 1998,
+    "genres": [
+     "alternative rock"
+    ],
+    "d": 0.607
+   },
+   {
+    "title": "Kiss the Crystal Flake",
+    "artist": "The Mother Hips",
+    "year": 2007,
+    "genres": [
+     "alternative rock"
+    ],
+    "d": 0.608
+   },
+   {
+    "title": "Back to the Grotto",
+    "artist": "The Mother Hips",
+    "year": 1992,
+    "genres": [
+     "alternative rock"
+    ],
+    "d": 0.612
+   }
+  ]
+ },
+ {
+  "hole": 5,
+  "x": 1.387,
+  "y": 5.483,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Reborn",
+    "artist": "Stryper",
+    "year": 2005,
+    "genres": [
+     "Christian metal"
+    ],
+    "d": 0.553
+   },
+   {
+    "title": "Present Arms",
+    "artist": "UB40",
+    "year": 1981,
+    "genres": [
+     "reggae"
+    ],
+    "d": 0.563
+   },
+   {
+    "title": "La Tawa",
+    "artist": "Zebda",
+    "year": 2003,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.571
+   },
+   {
+    "title": "No More Hell to Pay",
+    "artist": "Stryper",
+    "year": 2013,
+    "genres": [
+     "Christian metal"
+    ],
+    "d": 0.578
+   },
+   {
+    "title": "7: The Best of Stryper",
+    "artist": "Stryper",
+    "year": 2003,
+    "genres": [
+     "heavy metal music"
+    ],
+    "d": 0.584
+   },
+   {
+    "title": "Darker Than Blue – Soul from Jamdown, 1973–1980",
+    "artist": "various artists",
+    "year": 2001,
+    "genres": [],
+    "d": 0.585
+   },
+   {
+    "title": "Can't Stop the Rock",
+    "artist": "Stryper",
+    "year": 1991,
+    "genres": [
+     "Christian metal"
+    ],
+    "d": 0.6
+   },
+   {
+    "title": "India?",
+    "artist": "Suns of Arqa",
+    "year": 1984,
+    "genres": [],
+    "d": 0.602
+   },
+   {
+    "title": "Seven",
+    "artist": "Suns of Arqa",
+    "year": 1987,
+    "genres": [],
+    "d": 0.603
+   },
+   {
+    "title": "Bill Cosby Is Not Himself These Days",
+    "artist": "Bill Cosby",
+    "year": 1976,
+    "genres": [
+     "comedy"
+    ],
+    "d": 0.603
+   },
+   {
+    "title": "Walking on Sunshine",
+    "artist": "Eddy Grant",
+    "year": 1978,
+    "genres": [
+     "funk"
+    ],
+    "d": 0.606
+   },
+   {
+    "title": "Wadada Magic",
+    "artist": "Suns of Arqa",
+    "year": 1983,
+    "genres": [
+     "electronic music"
+    ],
+    "d": 0.607
+   }
+  ]
+ },
+ {
+  "hole": 6,
+  "x": 10.192,
+  "y": 0.052,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Half Empty Half Full",
+    "artist": "Cueshé",
+    "year": 2005,
+    "genres": [],
+    "d": 0.519
+   },
+   {
+    "title": "The Later Half of Day",
+    "artist": "The Dawn",
+    "year": 2008,
+    "genres": [
+     "jazz"
+    ],
+    "d": 0.623
+   },
+   {
+    "title": "Puno't Dulo",
+    "artist": "The Dawn",
+    "year": 1994,
+    "genres": [],
+    "d": 0.623
+   },
+   {
+    "title": "I Stand With You",
+    "artist": "The Dawn",
+    "year": 1988,
+    "genres": [
+     "Pinoy rock"
+    ],
+    "d": 0.625
+   },
+   {
+    "title": "Heart's Thunder",
+    "artist": "The Dawn",
+    "year": 1990,
+    "genres": [
+     "Pinoy rock"
+    ],
+    "d": 0.626
+   },
+   {
+    "title": "Abot Kamay",
+    "artist": "The Dawn",
+    "year": 1992,
+    "genres": [
+     "Pinoy rock"
+    ],
+    "d": 0.627
+   },
+   {
+    "title": "Iisang Bangka Tayo",
+    "artist": "The Dawn",
+    "year": 1991,
+    "genres": [
+     "new wave",
+     "Pinoy rock"
+    ],
+    "d": 0.628
+   },
+   {
+    "title": "The Story of The Dawn: The Ultimate OPM Collection",
+    "artist": "The Dawn",
+    "year": 2001,
+    "genres": [
+     "Pinoy rock"
+    ],
+    "d": 0.628
+   },
+   {
+    "title": "The Dawn: OPM Timeless Collection Gold Series",
+    "artist": "The Dawn",
+    "year": 1997,
+    "genres": [
+     "Pinoy rock"
+    ],
+    "d": 0.628
+   },
+   {
+    "title": "Prodigal Sun",
+    "artist": "The Dawn",
+    "year": 2000,
+    "genres": [
+     "Pinoy rock"
+    ],
+    "d": 0.628
+   },
+   {
+    "title": "Harapin",
+    "artist": "The Dawn",
+    "year": 2004,
+    "genres": [
+     "Pinoy rock"
+    ],
+    "d": 0.629
+   },
+   {
+    "title": "Sound the Alarm",
+    "artist": "The Dawn",
+    "year": 2009,
+    "genres": [
+     "Pinoy rock"
+    ],
+    "d": 0.629
+   }
+  ]
+ },
+ {
+  "hole": 7,
+  "x": 2.099,
+  "y": -0.288,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Live in Japan",
+    "artist": "Glen Campbell",
+    "year": 1975,
+    "genres": [
+     "traditional folk music"
+    ],
+    "d": 0.459
+   },
+   {
+    "title": "Love Is the Answer",
+    "artist": "Glen Campbell",
+    "year": 2004,
+    "genres": [],
+    "d": 0.46
+   },
+   {
+    "title": "Limited Collector's Edition",
+    "artist": "Glen Campbell",
+    "year": 1970,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.46
+   },
+   {
+    "title": "The 12 String Guitar of Glen Campbell",
+    "artist": "Glen Campbell",
+    "year": 1966,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.46
+   },
+   {
+    "title": "The Artistry of Glen Campbell",
+    "artist": "Glen Campbell",
+    "year": 1972,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.46
+   },
+   {
+    "title": "Gentle on My Mind",
+    "artist": "Glen Campbell",
+    "year": 1972,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.46
+   },
+   {
+    "title": "Rhinestone Cowboy Live, on the Air & in the Studio",
+    "artist": "Glen Campbell",
+    "year": 2005,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.46
+   },
+   {
+    "title": "All-Time Greatest Hits",
+    "artist": "Glen Campbell",
+    "year": 1993,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.46
+   },
+   {
+    "title": "The Good Time Songs of Glen Campbell",
+    "artist": "Glen Campbell",
+    "year": 1973,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.46
+   },
+   {
+    "title": "The Legacy",
+    "artist": "Glen Campbell",
+    "year": 2003,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.461
+   },
+   {
+    "title": "United We Stand",
+    "artist": "Glen Campbell",
+    "year": 1995,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.461
+   },
+   {
+    "title": "The Glen Campbell Collection",
+    "artist": "Glen Campbell",
+    "year": 1978,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.461
+   }
+  ]
+ },
+ {
+  "hole": 9,
+  "x": 1.47,
+  "y": 6.756,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Lágrimas y gozos",
+    "artist": "Ska-P",
+    "year": 2008,
+    "genres": [],
+    "d": 0.428
+   },
+   {
+    "title": "Refused",
+    "artist": "The Residents",
+    "year": 1999,
+    "genres": [],
+    "d": 0.43
+   },
+   {
+    "title": "12 Days of Brumalia",
+    "artist": "The Residents",
+    "year": 2004,
+    "genres": [],
+    "d": 0.435
+   },
+   {
+    "title": "Arkansas",
+    "artist": "The Residents",
+    "year": 2009,
+    "genres": [],
+    "d": 0.435
+   },
+   {
+    "title": "I Murdered Mommy",
+    "artist": "The Residents",
+    "year": 2004,
+    "genres": [],
+    "d": 0.436
+   },
+   {
+    "title": "Meet The Residents",
+    "artist": "The Residents",
+    "year": 1974,
+    "genres": [
+     "avant-garde music",
+     "experimental rock"
+    ],
+    "d": 0.437
+   },
+   {
+    "title": "Have a Bad Day",
+    "artist": "The Residents",
+    "year": 1996,
+    "genres": [],
+    "d": 0.439
+   },
+   {
+    "title": "Icky Flix",
+    "artist": "The Residents",
+    "year": 2001,
+    "genres": [
+     "avant-garde",
+     "noise rock",
+     "experimental music",
+     "mixed media"
+    ],
+    "d": 0.441
+   },
+   {
+    "title": "Lonely Teenager",
+    "artist": "The Residents",
+    "year": 2011,
+    "genres": [
+     "experimental rock"
+    ],
+    "d": 0.442
+   },
+   {
+    "title": "Dot.Com",
+    "artist": "The Residents",
+    "year": 2000,
+    "genres": [],
+    "d": 0.443
+   },
+   {
+    "title": "Title in Limbo",
+    "artist": "The Residents",
+    "year": 1983,
+    "genres": [
+     "experimental rock"
+    ],
+    "d": 0.443
+   },
+   {
+    "title": "Cube E: Live in Holland",
+    "artist": "The Residents",
+    "year": 1994,
+    "genres": [],
+    "d": 0.444
+   }
+  ]
+ },
+ {
+  "hole": 10,
+  "x": 1.387,
+  "y": 0.688,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Christmas with Nashville",
+    "artist": "various artists",
+    "year": 2014,
+    "genres": [
+     "country music",
+     "Christmas music",
+     "stage and screen"
+    ],
+    "d": 0.414
+   },
+   {
+    "title": "Wanna Be Your Joe",
+    "artist": "Billy Ray Cyrus",
+    "year": 2006,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.507
+   },
+   {
+    "title": "Home at Last",
+    "artist": "Billy Ray Cyrus",
+    "year": 2007,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.519
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 6, Volume 1",
+    "artist": "various artists",
+    "year": 2018,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.522
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 4, Volume 1",
+    "artist": "various artists",
+    "year": 2015,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.522
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 4, Volume 2",
+    "artist": "various artists",
+    "year": 2016,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.527
+   },
+   {
+    "title": "The Ghosts of Highway 20",
+    "artist": "Lucinda Williams",
+    "year": 2016,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.535
+   },
+   {
+    "title": "The Music of Nashville: Original Soundtrack, Season 2, Volume 1",
+    "artist": "various artists",
+    "year": 2013,
+    "genres": [
+     "country music",
+     "stage and screen"
+    ],
+    "d": 0.537
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 5, Volume 1",
+    "artist": "various artists",
+    "year": 2017,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.539
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 3, Volume 2",
+    "artist": "various artists",
+    "year": 2015,
+    "genres": [
+     "country music",
+     "stage and screen"
+    ],
+    "d": 0.541
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 1, Volume 1",
+    "artist": "various artists",
+    "year": 2012,
+    "genres": [
+     "country music",
+     "stage and screen"
+    ],
+    "d": 0.542
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 2, Volume 2",
+    "artist": "various artists",
+    "year": 2014,
+    "genres": [
+     "country music",
+     "stage and screen"
+    ],
+    "d": 0.543
+   }
+  ]
+ },
+ {
+  "hole": 11,
+  "x": 10.318,
+  "y": 2.343,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Deep Calm",
+    "artist": "Move",
+    "year": 2004,
+    "genres": [],
+    "d": 0.393
+   },
+   {
+    "title": "Remixers Play Move",
+    "artist": "Move",
+    "year": 2000,
+    "genres": [],
+    "d": 0.397
+   },
+   {
+    "title": "Rewind: Singles Collection+",
+    "artist": "Move",
+    "year": 2004,
+    "genres": [
+     "J-pop"
+    ],
+    "d": 0.402
+   },
+   {
+    "title": "Hyper Techno Mix Revolution II",
+    "artist": "Move",
+    "year": 2001,
+    "genres": [],
+    "d": 0.402
+   },
+   {
+    "title": "Fast Forward: Future Breakbeatnix",
+    "artist": "Move",
+    "year": 2004,
+    "genres": [
+     "J-pop"
+    ],
+    "d": 0.403
+   },
+   {
+    "title": "Grid",
+    "artist": "Move",
+    "year": 2006,
+    "genres": [],
+    "d": 0.403
+   },
+   {
+    "title": "Electrock",
+    "artist": "Move",
+    "year": 1998,
+    "genres": [],
+    "d": 0.406
+   },
+   {
+    "title": "Super Eurobeat Presents Euro Movement",
+    "artist": "Move",
+    "year": 2000,
+    "genres": [],
+    "d": 0.407
+   },
+   {
+    "title": "Missing Place",
+    "artist": "Favorite Blue",
+    "year": 1998,
+    "genres": [
+     "J-pop"
+    ],
+    "d": 0.409
+   },
+   {
+    "title": "Dreams & Memories",
+    "artist": "Favorite Blue",
+    "year": 1997,
+    "genres": [
+     "J-pop"
+    ],
+    "d": 0.409
+   },
+   {
+    "title": "Saharni El Shok",
+    "artist": "Fadel Chaker",
+    "year": 2009,
+    "genres": [],
+    "d": 0.544
+   },
+   {
+    "title": "Sidi Rouhi",
+    "artist": "Fadel Chaker",
+    "year": 2001,
+    "genres": [],
+    "d": 0.553
+   }
+  ]
+ },
+ {
+  "hole": 12,
+  "x": 9.018,
+  "y": 4.677,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Trippy Notes for Bass",
+    "artist": "Doug Wimbish",
+    "year": 1999,
+    "genres": [
+     "industrial hip-hop"
+    ],
+    "d": 0.39
+   },
+   {
+    "title": "All Day",
+    "artist": "Girl Talk",
+    "year": 2010,
+    "genres": [],
+    "d": 0.448
+   },
+   {
+    "title": "Your Mom's Favorite DJ",
+    "artist": "Kid Koala",
+    "year": 2006,
+    "genres": [
+     "turntablism"
+    ],
+    "d": 0.485
+   },
+   {
+    "title": "Feed the Animals",
+    "artist": "Girl Talk",
+    "year": 2008,
+    "genres": [
+     "mashup"
+    ],
+    "d": 0.523
+   },
+   {
+    "title": "Carpal Tunnel Syndrome",
+    "artist": "Kid Koala",
+    "year": 2000,
+    "genres": [
+     "trip hop",
+     "alternative hip-hop",
+     "electronica",
+     "turntablism"
+    ],
+    "d": 0.527
+   },
+   {
+    "title": "Rough and Ready Volume 2",
+    "artist": "Shabba Ranks",
+    "year": 1993,
+    "genres": [
+     "ragga"
+    ],
+    "d": 0.528
+   },
+   {
+    "title": "Ragamuffin Hip-Hop",
+    "artist": "Asher D and Daddy Freddy",
+    "year": 1988,
+    "genres": [
+     "ragga"
+    ],
+    "d": 0.568
+   },
+   {
+    "title": "Doublecheck Your Head",
+    "artist": "Max Tannone",
+    "year": 2009,
+    "genres": [],
+    "d": 0.57
+   },
+   {
+    "title": "Night Ripper",
+    "artist": "Girl Talk",
+    "year": 2006,
+    "genres": [
+     "mashup"
+    ],
+    "d": 0.579
+   },
+   {
+    "title": "Unstoppable",
+    "artist": "Girl Talk",
+    "year": 2004,
+    "genres": [
+     "mashup"
+    ],
+    "d": 0.586
+   },
+   {
+    "title": "De La Soulviet",
+    "artist": "TenDJiz",
+    "year": 2011,
+    "genres": [],
+    "d": 0.59
+   },
+   {
+    "title": "American Edit",
+    "artist": "Team9",
+    "year": 2005,
+    "genres": [
+     "mashup"
+    ],
+    "d": 0.593
+   }
+  ]
+ },
+ {
+  "hole": 13,
+  "x": 8.347,
+  "y": 6.162,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Kast alle papirene",
+    "artist": "deLillos",
+    "year": 1999,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.366
+   },
+   {
+    "title": "Suser videre",
+    "artist": "deLillos'85",
+    "year": 2006,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.369
+   },
+   {
+    "title": "Sent og tidlig",
+    "artist": "deLillos",
+    "year": 1995,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.37
+   },
+   {
+    "title": "Stakkars",
+    "artist": "deLillos",
+    "year": 1997,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.372
+   },
+   {
+    "title": "Festen er ikke over... det er kake igjen",
+    "artist": "deLillos",
+    "year": 2005,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.373
+   },
+   {
+    "title": "Varme mennesker",
+    "artist": "deLillos",
+    "year": 1991,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.374
+   },
+   {
+    "title": "Før var det morsomt med sne",
+    "artist": "deLillos",
+    "year": 1987,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.374
+   },
+   {
+    "title": "Svett smil",
+    "artist": "deLillos",
+    "year": 1990,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.376
+   },
+   {
+    "title": "Mere",
+    "artist": "deLillos",
+    "year": 1994,
+    "genres": [
+     "rock music",
+     "pop music"
+    ],
+    "d": 0.38
+   },
+   {
+    "title": "Gamle sanger om igjen",
+    "artist": "deLillos",
+    "year": 1998,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.381
+   },
+   {
+    "title": "Neste sommer",
+    "artist": "deLillos",
+    "year": 1993,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.383
+   },
+   {
+    "title": "365 fri",
+    "artist": "Tre Små Kinesere",
+    "year": 1990,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.427
+   }
+  ]
+ },
+ {
+  "hole": 14,
+  "x": 8.011,
+  "y": 0.052,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "kick iiii",
+    "artist": "Arca",
+    "year": 2021,
+    "genres": [],
+    "d": 0.364
+   },
+   {
+    "title": "KiCk i",
+    "artist": "Arca",
+    "year": 2020,
+    "genres": [],
+    "d": 0.377
+   },
+   {
+    "title": "kiCK iiiii",
+    "artist": "Arca",
+    "year": 2021,
+    "genres": [],
+    "d": 0.383
+   },
+   {
+    "title": "KICK ii",
+    "artist": "Arca",
+    "year": 2021,
+    "genres": [],
+    "d": 0.385
+   },
+   {
+    "title": "Connections",
+    "artist": "A. R. Rahman",
+    "year": 2009,
+    "genres": [
+     "world music"
+    ],
+    "d": 0.389
+   },
+   {
+    "title": "Lafzz",
+    "artist": "Hariharan",
+    "year": 2008,
+    "genres": [],
+    "d": 0.4
+   },
+   {
+    "title": "XXXXX (album)",
+    "artist": "Arca",
+    "year": 2026,
+    "genres": [],
+    "d": 0.401
+   },
+   {
+    "title": "The Best of Lucky Ali",
+    "artist": "Lucky Ali",
+    "year": 2005,
+    "genres": [],
+    "d": 0.403
+   },
+   {
+    "title": "He Hofi'ah Kmo HaRuach",
+    "artist": "Ehud Banai",
+    "year": 2017,
+    "genres": [
+     "Judaeo-Spanish",
+     "world music"
+    ],
+    "d": 0.404
+   },
+   {
+    "title": "Ekti Katha",
+    "artist": "Shreya Ghoshal",
+    "year": 1999,
+    "genres": [
+     "Indian film music"
+    ],
+    "d": 0.407
+   },
+   {
+    "title": "Bendhechhi Beena",
+    "artist": "Shreya Ghoshal",
+    "year": 1998,
+    "genres": [],
+    "d": 0.407
+   },
+   {
+    "title": "Get Lucky: Lucky Ali Greatest Hits",
+    "artist": "Lucky Ali",
+    "year": 2009,
+    "genres": [],
+    "d": 0.409
+   }
+  ]
+ },
+ {
+  "hole": 15,
+  "x": 8.892,
+  "y": 3.446,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Sol Filosofia",
+    "artist": "Sauti Sol",
+    "year": 2011,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.353
+   },
+   {
+    "title": "Black President",
+    "artist": "Brenda Fassie",
+    "year": 1990,
+    "genres": [],
+    "d": 0.357
+   },
+   {
+    "title": "Beef or Chicken",
+    "artist": "Teriyaki Boyz",
+    "year": 2006,
+    "genres": [],
+    "d": 0.359
+   },
+   {
+    "title": "&&&&&",
+    "artist": "Arca",
+    "year": 2013,
+    "genres": [],
+    "d": 0.377
+   },
+   {
+    "title": "Spirit of Africa",
+    "artist": "Kenyan Boys Choir",
+    "year": 2009,
+    "genres": [],
+    "d": 0.385
+   },
+   {
+    "title": "Live My Life",
+    "artist": "Boris Titulaer",
+    "year": 2009,
+    "genres": [],
+    "d": 0.386
+   },
+   {
+    "title": "Faces to the Sun",
+    "artist": "Mango Groove",
+    "year": 2016,
+    "genres": [
+     "African popular music"
+    ],
+    "d": 0.411
+   },
+   {
+    "title": "Syncro System",
+    "artist": "King Sunny Adé",
+    "year": 1983,
+    "genres": [
+     "Jùjú music"
+    ],
+    "d": 0.424
+   },
+   {
+    "title": "Entrañas",
+    "artist": "Arca",
+    "year": 2016,
+    "genres": [
+     "experimental music"
+    ],
+    "d": 0.424
+   },
+   {
+    "title": "Egomaniac",
+    "artist": "Kongos",
+    "year": 2016,
+    "genres": [
+     "kwaito"
+    ],
+    "d": 0.429
+   },
+   {
+    "title": "Live and Die in Afrika",
+    "artist": "Sauti Sol",
+    "year": 2015,
+    "genres": [
+     "African popular music"
+    ],
+    "d": 0.432
+   },
+   {
+    "title": "Bloudruk",
+    "artist": "Johannes Kerkorrel",
+    "year": 1992,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.443
+   }
+  ]
+ },
+ {
+  "hole": 16,
+  "x": 7.76,
+  "y": 5.78,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "True Lies",
+    "artist": "Dive",
+    "year": 1999,
+    "genres": [
+     "industrial music"
+    ],
+    "d": 0.343
+   },
+   {
+    "title": "365 fri",
+    "artist": "Tre Små Kinesere",
+    "year": 1990,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.356
+   },
+   {
+    "title": "The Best of Dino Merlin",
+    "artist": "Dino Merlin",
+    "year": 2001,
+    "genres": [],
+    "d": 0.362
+   },
+   {
+    "title": "Stars Die – Rare & Unreleased",
+    "artist": "Porcupine Tree",
+    "year": 1999,
+    "genres": [],
+    "d": 0.369
+   },
+   {
+    "title": "Implements of Hell",
+    "artist": "Suicide Commando",
+    "year": 2010,
+    "genres": [
+     "industrial music",
+     "electronic body music"
+    ],
+    "d": 0.37
+   },
+   {
+    "title": "Live Koševo",
+    "artist": "Dino Merlin",
+    "year": 2005,
+    "genres": [],
+    "d": 0.372
+   },
+   {
+    "title": "Pogo Au Go-Go",
+    "artist": "Bickley",
+    "year": 1996,
+    "genres": [],
+    "d": 0.373
+   },
+   {
+    "title": "XMII",
+    "artist": "Porcupine Tree",
+    "year": 2005,
+    "genres": [
+     "progressive rock"
+    ],
+    "d": 0.375
+   },
+   {
+    "title": "Dino Merlin Koševo 19. Juli",
+    "artist": "Dino Merlin",
+    "year": 2008,
+    "genres": [],
+    "d": 0.377
+   },
+   {
+    "title": "Yellow Hedgerow Dreamscape",
+    "artist": "Porcupine Tree",
+    "year": 1994,
+    "genres": [
+     "psychedelic rock"
+    ],
+    "d": 0.378
+   },
+   {
+    "title": "Pogo à Go Go!",
+    "artist": "various artists",
+    "year": 1986,
+    "genres": [],
+    "d": 0.378
+   },
+   {
+    "title": "Nešto lijepo treba da se desi",
+    "artist": "Dino Merlin",
+    "year": 1989,
+    "genres": [
+     "pop rock"
+    ],
+    "d": 0.38
+   }
+  ]
+ },
+ {
+  "hole": 17,
+  "x": 6.25,
+  "y": -0.458,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Gafieira Universal",
+    "artist": "Banda Black Rio",
+    "year": 1978,
+    "genres": [
+     "jazz",
+     "samba",
+     "soul",
+     "funk"
+    ],
+    "d": 0.328
+   },
+   {
+    "title": "De André canta De André",
+    "artist": "Cristiano De André",
+    "year": 2009,
+    "genres": [],
+    "d": 0.33
+   },
+   {
+    "title": "Les Contes du Singe Fou",
+    "artist": "Clearlight",
+    "year": 1976,
+    "genres": [
+     "progressive rock"
+    ],
+    "d": 0.341
+   },
+   {
+    "title": "Sujinho",
+    "artist": "Ivan Conti",
+    "year": 2008,
+    "genres": [
+     "samba",
+     "funk"
+    ],
+    "d": 0.355
+   },
+   {
+    "title": "Abbà Pater",
+    "artist": "John Paul II",
+    "year": 1999,
+    "genres": [
+     "Christian music"
+    ],
+    "d": 0.357
+   },
+   {
+    "title": "Músicas para Louvar ao Senhor",
+    "artist": "Marcelo Rossi",
+    "year": 1998,
+    "genres": [],
+    "d": 0.387
+   },
+   {
+    "title": "Red Hot + Country",
+    "artist": "Red Hot Organization",
+    "year": 1994,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.394
+   },
+   {
+    "title": "The Sea and the Bells",
+    "artist": "Rachel's",
+    "year": 1996,
+    "genres": [
+     "instrumental music"
+    ],
+    "d": 0.396
+   },
+   {
+    "title": "Canto General",
+    "artist": "Petros Pandis",
+    "year": 1975,
+    "genres": [],
+    "d": 0.41
+   },
+   {
+    "title": "Alturas de Machu Picchu",
+    "artist": "Los Jaivas",
+    "year": 1980,
+    "genres": [
+     "progressive rock"
+    ],
+    "d": 0.424
+   },
+   {
+    "title": "Offbeat: A Red Hot Soundtrip",
+    "artist": "Red Hot Organization",
+    "year": 1996,
+    "genres": [
+     "indie rock"
+    ],
+    "d": 0.429
+   },
+   {
+    "title": "Maria Fumaça",
+    "artist": "Banda Black Rio",
+    "year": 1977,
+    "genres": [
+     "jazz",
+     "samba",
+     "funk"
+    ],
+    "d": 0.429
+   }
+  ]
+ },
+ {
+  "hole": 18,
+  "x": 7.592,
+  "y": 6.968,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Strange Charm",
+    "artist": "Gary Numan",
+    "year": 1986,
+    "genres": [
+     "electronic music"
+    ],
+    "d": 0.32
+   },
+   {
+    "title": "Bread and Amphetamines",
+    "artist": "Big Sha",
+    "year": 2008,
+    "genres": [
+     "rapping"
+    ],
+    "d": 0.322
+   },
+   {
+    "title": "Nek'af uzhas, nek'af at",
+    "artist": "Hipodil",
+    "year": 1994,
+    "genres": [],
+    "d": 0.323
+   },
+   {
+    "title": "Tu'pest",
+    "artist": "Hipodil",
+    "year": 1999,
+    "genres": [],
+    "d": 0.323
+   },
+   {
+    "title": "S gol v rukata...",
+    "artist": "Hipodil",
+    "year": 1996,
+    "genres": [],
+    "d": 0.324
+   },
+   {
+    "title": "Replicas",
+    "artist": "Tubeway Army",
+    "year": 1979,
+    "genres": [],
+    "d": 0.327
+   },
+   {
+    "title": "Alkoholen delirium",
+    "artist": "Hipodil",
+    "year": 1993,
+    "genres": [
+     "rock and roll"
+    ],
+    "d": 0.337
+   },
+   {
+    "title": "The Fury",
+    "artist": "Gary Numan",
+    "year": 1985,
+    "genres": [
+     "synth-pop"
+    ],
+    "d": 0.338
+   },
+   {
+    "title": "Suma Sumárum – 1989 - 2014",
+    "artist": "Kabát",
+    "year": 2013,
+    "genres": [
+     "hard rock"
+    ],
+    "d": 0.34
+   },
+   {
+    "title": "Machine and Soul",
+    "artist": "Gary Numan",
+    "year": 1992,
+    "genres": [
+     "new wave",
+     "funk",
+     "pop rock",
+     "dark wave"
+    ],
+    "d": 0.345
+   },
+   {
+    "title": "Olympic 4",
+    "artist": "Olympic",
+    "year": 1974,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.346
+   },
+   {
+    "title": "Želva",
+    "artist": "Olympic",
+    "year": 1968,
+    "genres": [
+     "rock music"
+    ],
+    "d": 0.348
+   }
+  ]
+ },
+ {
+  "hole": 19,
+  "x": 8.011,
+  "y": 1.791,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "White Shoes & The Couples Company",
+    "artist": "White Shoes & The Couples Company",
+    "year": 2005,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.29
+   },
+   {
+    "title": "Dolaze nam bolji dani",
+    "artist": "Dragana Mirković",
+    "year": 1992,
+    "genres": [
+     "traditional folk music",
+     "Europop"
+    ],
+    "d": 0.308
+   },
+   {
+    "title": "Tokyo Star",
+    "artist": "Miliyah Kato",
+    "year": 2008,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.309
+   },
+   {
+    "title": "Eksplozija",
+    "artist": "Dragana Mirković",
+    "year": 2008,
+    "genres": [
+     "folk music"
+    ],
+    "d": 0.31
+   },
+   {
+    "title": "Dobra devojka",
+    "artist": "Dragana Mirković",
+    "year": 1991,
+    "genres": [
+     "traditional folk music",
+     "Europop"
+    ],
+    "d": 0.312
+   },
+   {
+    "title": "Ne moze nam niko nista",
+    "artist": "Mitar Mirić",
+    "year": 1989,
+    "genres": [],
+    "d": 0.313
+   },
+   {
+    "title": "Out of the Box",
+    "artist": "Jade Villalon",
+    "year": 2007,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.315
+   },
+   {
+    "title": "Sama",
+    "artist": "Dragana Mirković",
+    "year": 2000,
+    "genres": [
+     "traditional folk music",
+     "Europop"
+    ],
+    "d": 0.315
+   },
+   {
+    "title": "Najlepši par",
+    "artist": "Dragana Mirković",
+    "year": 1988,
+    "genres": [
+     "folk music"
+    ],
+    "d": 0.316
+   },
+   {
+    "title": "Ruže cvetaju samo u pesmama",
+    "artist": "Dragana Mirković",
+    "year": 1987,
+    "genres": [
+     "folk music"
+    ],
+    "d": 0.318
+   },
+   {
+    "title": "Spasi me samoće",
+    "artist": "Dragana Mirković",
+    "year": 1986,
+    "genres": [
+     "traditional folk music"
+    ],
+    "d": 0.318
+   },
+   {
+    "title": "Plači Zemljo",
+    "artist": "Dragana Mirković",
+    "year": 1995,
+    "genres": [],
+    "d": 0.319
+   }
+  ]
+ },
+ {
+  "hole": 20,
+  "x": 9.269,
+  "y": 0.731,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Maharani",
+    "artist": "Nikki Palikat",
+    "year": 2005,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.287
+   },
+   {
+    "title": "Sao tung dawkjan",
+    "artist": "Jintara Poonlarp",
+    "year": 2007,
+    "genres": [],
+    "d": 0.313
+   },
+   {
+    "title": "Mor lam sa on 12 Hello tor pit",
+    "artist": "Jintara Poonlarp",
+    "year": 2006,
+    "genres": [],
+    "d": 0.313
+   },
+   {
+    "title": "Mor lam sa on 13 Huang faen daen chum num",
+    "artist": "Jintara Poonlarp",
+    "year": 2006,
+    "genres": [],
+    "d": 0.316
+   },
+   {
+    "title": "Rock Mor lam sa on 10 Payanak fak rak",
+    "artist": "Jintara Poonlarp",
+    "year": 2004,
+    "genres": [],
+    "d": 0.317
+   },
+   {
+    "title": "Wan puean kian jot mai",
+    "artist": "Jintara Poonlarp",
+    "year": 1987,
+    "genres": [],
+    "d": 0.318
+   },
+   {
+    "title": "Jin ma leaw ja 1 Sung bao jaochu",
+    "artist": "Jintara Poonlarp",
+    "year": 2003,
+    "genres": [],
+    "d": 0.318
+   },
+   {
+    "title": "Luk tung sa on 4 Sao nam pong sa uern",
+    "artist": "Jintara Poonlarp",
+    "year": 2001,
+    "genres": [],
+    "d": 0.32
+   },
+   {
+    "title": "Sao rai man",
+    "artist": "Jintara Poonlarp",
+    "year": 1990,
+    "genres": [],
+    "d": 0.32
+   },
+   {
+    "title": "Liham at Lihim",
+    "artist": "Gloc-9",
+    "year": 2013,
+    "genres": [
+     "Pinoy hip hop"
+    ],
+    "d": 0.328
+   },
+   {
+    "title": "Arwut Lab",
+    "artist": "Christina Aguilar",
+    "year": 1992,
+    "genres": [
+     "pop music",
+     "dance music"
+    ],
+    "d": 0.341
+   },
+   {
+    "title": "My Inspiration",
+    "artist": "Jake Zyrus",
+    "year": 2009,
+    "genres": [],
+    "d": 0.36
+   }
+  ]
+ },
+ {
+  "hole": 21,
+  "x": 6.376,
+  "y": 7.986,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Dedicated to Peter Kürten",
+    "artist": "Whitehouse",
+    "year": 1981,
+    "genres": [
+     "power electronics"
+    ],
+    "d": 0.277
+   },
+   {
+    "title": "Twice Is Not Enough",
+    "artist": "Whitehouse",
+    "year": 1991,
+    "genres": [
+     "dark ambient",
+     "power electronics"
+    ],
+    "d": 0.293
+   },
+   {
+    "title": "Great White Death",
+    "artist": "Whitehouse",
+    "year": 1985,
+    "genres": [
+     "power electronics"
+    ],
+    "d": 0.295
+   },
+   {
+    "title": "Racket",
+    "artist": "Whitehouse",
+    "year": 2007,
+    "genres": [
+     "power electronics"
+    ],
+    "d": 0.295
+   },
+   {
+    "title": "...Night Crawls In",
+    "artist": "The Crüxshadows",
+    "year": 1993,
+    "genres": [
+     "techno",
+     "trance"
+    ],
+    "d": 0.296
+   },
+   {
+    "title": "Mummy and Daddy",
+    "artist": "Whitehouse",
+    "year": 1998,
+    "genres": [],
+    "d": 0.297
+   },
+   {
+    "title": "Psychopathia Sexualis",
+    "artist": "Whitehouse",
+    "year": 1982,
+    "genres": [
+     "power electronics"
+    ],
+    "d": 0.297
+   },
+   {
+    "title": "Total Sex",
+    "artist": "Whitehouse",
+    "year": 1980,
+    "genres": [
+     "noise music",
+     "power electronics"
+    ],
+    "d": 0.3
+   },
+   {
+    "title": "Right to Kill",
+    "artist": "Whitehouse",
+    "year": 1983,
+    "genres": [
+     "power electronics"
+    ],
+    "d": 0.301
+   },
+   {
+    "title": "Thank Your Lucky Stars",
+    "artist": "Whitehouse",
+    "year": 1990,
+    "genres": [
+     "power electronics",
+     "avant-garde music",
+     "noise music"
+    ],
+    "d": 0.301
+   },
+   {
+    "title": "Erector",
+    "artist": "Whitehouse",
+    "year": 1981,
+    "genres": [
+     "power electronics"
+    ],
+    "d": 0.302
+   },
+   {
+    "title": "Birthdeath Experience",
+    "artist": "Whitehouse",
+    "year": 1980,
+    "genres": [
+     "noise music",
+     "power electronics"
+    ],
+    "d": 0.304
+   }
+  ]
+ },
+ {
+  "hole": 22,
+  "x": 1.345,
+  "y": 3.531,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Shout, Sister, Shout: A Tribute to Sister Rosetta Tharpe",
+    "artist": "various artists",
+    "year": 2003,
+    "genres": [],
+    "d": 0.277
+   },
+   {
+    "title": "Far Away So Close",
+    "artist": "Bellamy Young",
+    "year": 2015,
+    "genres": [],
+    "d": 0.281
+   },
+   {
+    "title": "High Priest of Harmful Matter: Tales from the Trial",
+    "artist": "Jello Biafra",
+    "year": 1989,
+    "genres": [
+     "spoken word"
+    ],
+    "d": 0.305
+   },
+   {
+    "title": "Snap, Crackle & Bop",
+    "artist": "John Cooper Clarke",
+    "year": 1980,
+    "genres": [
+     "poetry",
+     "spoken word"
+    ],
+    "d": 0.335
+   },
+   {
+    "title": "We'll Never Turn Back",
+    "artist": "Mavis Staples",
+    "year": 2007,
+    "genres": [
+     "gospel music"
+    ],
+    "d": 0.342
+   },
+   {
+    "title": "Disguise in Love",
+    "artist": "John Cooper Clarke",
+    "year": 1978,
+    "genres": [
+     "spoken word"
+    ],
+    "d": 0.349
+   },
+   {
+    "title": "Talk Is Cheap Vol II",
+    "artist": "Henry Rollins",
+    "year": 2003,
+    "genres": [
+     "spoken word"
+    ],
+    "d": 0.359
+   },
+   {
+    "title": "Zip Style Method",
+    "artist": "John Cooper Clarke",
+    "year": 1982,
+    "genres": [
+     "spoken word"
+    ],
+    "d": 0.364
+   },
+   {
+    "title": "The Courtauld Talks",
+    "artist": "Killing Joke",
+    "year": 1989,
+    "genres": [
+     "acoustic music",
+     "spoken word"
+    ],
+    "d": 0.367
+   },
+   {
+    "title": "Soft Skulls",
+    "artist": "Doseone",
+    "year": 2007,
+    "genres": [],
+    "d": 0.369
+   },
+   {
+    "title": "Talk Is Cheap Vol III",
+    "artist": "Henry Rollins",
+    "year": 2004,
+    "genres": [
+     "spoken word"
+    ],
+    "d": 0.375
+   },
+   {
+    "title": "Dream Love + Pray",
+    "artist": "Rhythm & News",
+    "year": 1994,
+    "genres": [],
+    "d": 0.38
+   }
+  ]
+ },
+ {
+  "hole": 23,
+  "x": 0.632,
+  "y": 0.943,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "TeeVee Toons: The Commercials",
+    "artist": "various artists",
+    "year": 1989,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.276
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 3, Volume 2",
+    "artist": "various artists",
+    "year": 2015,
+    "genres": [
+     "country music",
+     "stage and screen"
+    ],
+    "d": 0.276
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 1, Volume 2",
+    "artist": "various artists",
+    "year": 2013,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.278
+   },
+   {
+    "title": "All-Time Top 100 TV Themes",
+    "artist": "various artists",
+    "year": 2005,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.281
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 5, Volume 1",
+    "artist": "various artists",
+    "year": 2017,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.281
+   },
+   {
+    "title": "The Music of Nashville: Original Soundtrack, Season 2, Volume 1",
+    "artist": "various artists",
+    "year": 2013,
+    "genres": [
+     "country music",
+     "stage and screen"
+    ],
+    "d": 0.282
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 3, Volume 1",
+    "artist": "various artists",
+    "year": 2014,
+    "genres": [
+     "country music",
+     "stage and screen"
+    ],
+    "d": 0.283
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 2, Volume 2",
+    "artist": "various artists",
+    "year": 2014,
+    "genres": [
+     "country music",
+     "stage and screen"
+    ],
+    "d": 0.283
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 1, Volume 1",
+    "artist": "various artists",
+    "year": 2012,
+    "genres": [
+     "country music",
+     "stage and screen"
+    ],
+    "d": 0.285
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 4, Volume 2",
+    "artist": "various artists",
+    "year": 2016,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.285
+   },
+   {
+    "title": "The Music of Nashville – Original Soundtrack, Season 4, Volume 1",
+    "artist": "various artists",
+    "year": 2015,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.286
+   },
+   {
+    "title": "Television's Greatest Hits, Volume 5: In Living Color",
+    "artist": "various artists",
+    "year": 1996,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.29
+   }
+  ]
+ },
+ {
+  "hole": 24,
+  "x": 9.856,
+  "y": 1.622,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Inclination IV",
+    "artist": "Hamada Mari",
+    "year": 2026,
+    "genres": [],
+    "d": 0.276
+   },
+   {
+    "title": "Anti-Heroine",
+    "artist": "Hamada Mari",
+    "year": 1993,
+    "genres": [
+     "J-pop"
+    ],
+    "d": 0.276
+   },
+   {
+    "title": "Inclination",
+    "artist": "Hamada Mari",
+    "year": 1994,
+    "genres": [],
+    "d": 0.277
+   },
+   {
+    "title": "Heart and Soul (Mari Hamada album)",
+    "artist": "Hamada Mari",
+    "year": 1988,
+    "genres": [],
+    "d": 0.279
+   },
+   {
+    "title": "Light for the Ages -35th Anniversary Best～Fan's Selection-",
+    "artist": "Hamada Mari",
+    "year": 2019,
+    "genres": [],
+    "d": 0.286
+   },
+   {
+    "title": "Mari Hamada Greatest Hits",
+    "artist": "Hamada Mari",
+    "year": 2000,
+    "genres": [],
+    "d": 0.287
+   },
+   {
+    "title": "Mission",
+    "artist": "Hamada Mari",
+    "year": 2016,
+    "genres": [],
+    "d": 0.292
+   },
+   {
+    "title": "Sense of Self",
+    "artist": "Hamada Mari",
+    "year": 2003,
+    "genres": [
+     "J-pop"
+    ],
+    "d": 0.293
+   },
+   {
+    "title": "Aestetica",
+    "artist": "Hamada Mari",
+    "year": 2010,
+    "genres": [],
+    "d": 0.297
+   },
+   {
+    "title": "Cats and Dogs",
+    "artist": "Hamada Mari",
+    "year": 1998,
+    "genres": [],
+    "d": 0.297
+   },
+   {
+    "title": "Lunatic Doll",
+    "artist": "Hamada Mari",
+    "year": 1983,
+    "genres": [],
+    "d": 0.297
+   },
+   {
+    "title": "Queen G",
+    "artist": "G.E.M.",
+    "year": 2018,
+    "genres": [],
+    "d": 0.298
+   }
+  ]
+ },
+ {
+  "hole": 25,
+  "x": 1.554,
+  "y": 2.088,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Comal County Blue",
+    "artist": "Jason Boland & the Stragglers",
+    "year": 2008,
+    "genres": [
+     "red dirt"
+    ],
+    "d": 0.272
+   },
+   {
+    "title": "24 timers service",
+    "artist": "Vazelina Bilopphøggers",
+    "year": 1980,
+    "genres": [
+     "rock and roll"
+    ],
+    "d": 0.279
+   },
+   {
+    "title": "Cruel Intentions & Fashion Show",
+    "artist": "Cory Lee",
+    "year": 2012,
+    "genres": [],
+    "d": 0.279
+   },
+   {
+    "title": "LazyTown – The New Album",
+    "artist": "various artists",
+    "year": 2007,
+    "genres": [
+     "children's music",
+     "stage and screen"
+    ],
+    "d": 0.287
+   },
+   {
+    "title": "Rocky Mountain Holiday",
+    "artist": "John Denver",
+    "year": 1983,
+    "genres": [
+     "children's film"
+    ],
+    "d": 0.288
+   },
+   {
+    "title": "Kermit Unpigged",
+    "artist": "The Muppets",
+    "year": 1994,
+    "genres": [
+     "comedy rock"
+    ],
+    "d": 0.288
+   },
+   {
+    "title": "Remix Collection",
+    "artist": "Cory Lee",
+    "year": 2008,
+    "genres": [],
+    "d": 0.289
+   },
+   {
+    "title": "Desperado – The Soundtrack",
+    "artist": "various artists",
+    "year": 1995,
+    "genres": [
+     "rock music",
+     "pop music",
+     "ranchera",
+     "Chicano rock"
+    ],
+    "d": 0.292
+   },
+   {
+    "title": "What a Difference a Day Makes",
+    "artist": "Cory Lee",
+    "year": 2005,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.294
+   },
+   {
+    "title": "Hot Pink Heart Part One",
+    "artist": "Cory Lee",
+    "year": 2012,
+    "genres": [],
+    "d": 0.294
+   },
+   {
+    "title": "Sinful Innocence",
+    "artist": "Cory Lee",
+    "year": 2007,
+    "genres": [
+     "urban contemporary"
+    ],
+    "d": 0.298
+   },
+   {
+    "title": "Somewhere in the Middle",
+    "artist": "Jason Boland & the Stragglers",
+    "year": 2004,
+    "genres": [
+     "red dirt"
+    ],
+    "d": 0.302
+   }
+  ]
+ },
+ {
+  "hole": 26,
+  "x": 2.015,
+  "y": 7.222,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "She",
+    "artist": "Jerusalem",
+    "year": 2010,
+    "genres": [
+     "rock music",
+     "hard rock"
+    ],
+    "d": 0.263
+   },
+   {
+    "title": "Volüm Fyra",
+    "artist": "Jerusalem",
+    "year": 1998,
+    "genres": [
+     "hard rock"
+    ],
+    "d": 0.267
+   },
+   {
+    "title": "Tretti",
+    "artist": "Jerusalem",
+    "year": 2006,
+    "genres": [
+     "hard rock"
+    ],
+    "d": 0.268
+   },
+   {
+    "title": "Classics 3",
+    "artist": "Jerusalem",
+    "year": 1995,
+    "genres": [
+     "hard rock"
+    ],
+    "d": 0.271
+   },
+   {
+    "title": "Klassiker 2",
+    "artist": "Jerusalem",
+    "year": 1993,
+    "genres": [
+     "hard rock"
+    ],
+    "d": 0.271
+   },
+   {
+    "title": "The Wizard's Chosen Few",
+    "artist": "Axel Rudi Pell",
+    "year": 2000,
+    "genres": [],
+    "d": 0.271
+   },
+   {
+    "title": "Eternal Prisoner",
+    "artist": "Axel Rudi Pell",
+    "year": 1992,
+    "genres": [
+     "heavy metal music"
+    ],
+    "d": 0.273
+   },
+   {
+    "title": "Magic",
+    "artist": "Axel Rudi Pell",
+    "year": 1997,
+    "genres": [
+     "heavy metal music"
+    ],
+    "d": 0.274
+   },
+   {
+    "title": "Kings and Queens",
+    "artist": "Axel Rudi Pell",
+    "year": 2004,
+    "genres": [
+     "heavy metal music"
+    ],
+    "d": 0.274
+   },
+   {
+    "title": "Into the Storm",
+    "artist": "Axel Rudi Pell",
+    "year": 2014,
+    "genres": [],
+    "d": 0.274
+   },
+   {
+    "title": "The Masquerade Ball",
+    "artist": "Axel Rudi Pell",
+    "year": 2000,
+    "genres": [
+     "traditional heavy metal"
+    ],
+    "d": 0.274
+   },
+   {
+    "title": "Black Moon Pyramid",
+    "artist": "Axel Rudi Pell",
+    "year": 1996,
+    "genres": [
+     "traditional heavy metal"
+    ],
+    "d": 0.274
+   }
+  ]
+ },
+ {
+  "hole": 27,
+  "x": 3.064,
+  "y": -0.627,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "The Gershwins' Porgy and Bess",
+    "artist": "various artists",
+    "year": 2006,
+    "genres": [
+     "opera"
+    ],
+    "d": 0.253
+   },
+   {
+    "title": "The Glenn Miller Story",
+    "artist": "Glenn Miller & His Orchestra",
+    "year": 1954,
+    "genres": [],
+    "d": 0.263
+   },
+   {
+    "title": "Dance to the Music from Tenderloin",
+    "artist": "Nelson Riddle & His Orchestra",
+    "year": 1961,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.284
+   },
+   {
+    "title": "Masters of Turkish Music",
+    "artist": "various artists",
+    "year": 1990,
+    "genres": [
+     "Ottoman classical music"
+    ],
+    "d": 0.295
+   },
+   {
+    "title": "Büyük Düşler",
+    "artist": "Mor ve Ötesi",
+    "year": 2006,
+    "genres": [
+     "alternative rock"
+    ],
+    "d": 0.296
+   },
+   {
+    "title": "Porgy & Bess",
+    "artist": "Lawrence Winters",
+    "year": 1951,
+    "genres": [
+     "opera",
+     "stage and screen"
+    ],
+    "d": 0.301
+   },
+   {
+    "title": "Ağlama Bebeğim",
+    "artist": "Ahmet Kaya",
+    "year": 1984,
+    "genres": [
+     "protest song"
+    ],
+    "d": 0.302
+   },
+   {
+    "title": "Go",
+    "artist": "Bedük",
+    "year": 2010,
+    "genres": [
+     "electronic music"
+    ],
+    "d": 0.312
+   },
+   {
+    "title": "Aranjman 2011",
+    "artist": "Candan Erçetin",
+    "year": 2011,
+    "genres": [],
+    "d": 0.317
+   },
+   {
+    "title": "Hadise",
+    "artist": "Hadise",
+    "year": 2008,
+    "genres": [
+     "rhythm and blues"
+    ],
+    "d": 0.321
+   },
+   {
+    "title": "Pour Lui",
+    "artist": "Ajda Pekkan",
+    "year": 1978,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.322
+   },
+   {
+    "title": "Köledoyuran",
+    "artist": "Replikas",
+    "year": 2000,
+    "genres": [],
+    "d": 0.326
+   }
+  ]
+ },
+ {
+  "hole": 28,
+  "x": 4.28,
+  "y": 0.009,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Crime and Dissonance",
+    "artist": "Ennio Morricone",
+    "year": 2005,
+    "genres": [
+     "film score"
+    ],
+    "d": 0.248
+   },
+   {
+    "title": "Compositions",
+    "artist": "Anita Baker",
+    "year": 1990,
+    "genres": [
+     "rhythm and blues",
+     "smooth jazz",
+     "contemporary R&B",
+     "soul jazz"
+    ],
+    "d": 0.249
+   },
+   {
+    "title": "What a Diff'rence a Day Makes!",
+    "artist": "Dinah Washington",
+    "year": 1959,
+    "genres": [],
+    "d": 0.259
+   },
+   {
+    "title": "All in Love Is Fair",
+    "artist": "Nancy Wilson",
+    "year": 1974,
+    "genres": [
+     "rhythm and blues",
+     "soul"
+    ],
+    "d": 0.26
+   },
+   {
+    "title": "Christmas",
+    "artist": "Michael Bublé",
+    "year": 2011,
+    "genres": [
+     "jazz",
+     "swing",
+     "easy listening",
+     "Christmas music"
+    ],
+    "d": 0.264
+   },
+   {
+    "title": "How Glad I Am",
+    "artist": "Nancy Wilson",
+    "year": 1964,
+    "genres": [],
+    "d": 0.267
+   },
+   {
+    "title": "Giving You the Best That I Got",
+    "artist": "Anita Baker",
+    "year": 1988,
+    "genres": [
+     "soul jazz"
+    ],
+    "d": 0.29
+   },
+   {
+    "title": "Ocean's Kingdom",
+    "artist": "Paul McCartney",
+    "year": 2011,
+    "genres": [
+     "classical music"
+    ],
+    "d": 0.298
+   },
+   {
+    "title": "I Know I Love Him",
+    "artist": "Nancy Wilson",
+    "year": 1973,
+    "genres": [
+     "soul",
+     "vocal jazz"
+    ],
+    "d": 0.305
+   },
+   {
+    "title": "Walk the Line",
+    "artist": "Mary Wilson",
+    "year": 1992,
+    "genres": [
+     "rhythm and blues"
+    ],
+    "d": 0.307
+   },
+   {
+    "title": "The Essential David Campbell",
+    "artist": "David Campbell",
+    "year": 2015,
+    "genres": [],
+    "d": 0.308
+   },
+   {
+    "title": "Michael Bublé",
+    "artist": "Michael Bublé",
+    "year": 2003,
+    "genres": [
+     "pop music"
+    ],
+    "d": 0.314
+   }
+  ]
+ },
+ {
+  "hole": 29,
+  "x": 2.686,
+  "y": 0.264,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Oliver! – Original Soundtrack Recording",
+    "artist": "Lionel Bart",
+    "year": 1968,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.245
+   },
+   {
+    "title": "Guitar Monsters",
+    "artist": "Chet Atkins",
+    "year": 1978,
+    "genres": [
+     "jazz",
+     "country music"
+    ],
+    "d": 0.267
+   },
+   {
+    "title": "Miss Smith to You!",
+    "artist": "Lavay Smith",
+    "year": 2009,
+    "genres": [],
+    "d": 0.267
+   },
+   {
+    "title": "Black Book",
+    "artist": "Anne Dudley",
+    "year": 2006,
+    "genres": [],
+    "d": 0.275
+   },
+   {
+    "title": "Picks the Best",
+    "artist": "Chet Atkins",
+    "year": 1967,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.276
+   },
+   {
+    "title": "Boots with Brass",
+    "artist": "Boots Randolph",
+    "year": 1970,
+    "genres": [
+     "jazz"
+    ],
+    "d": 0.277
+   },
+   {
+    "title": "East Tennessee Christmas",
+    "artist": "Chet Atkins",
+    "year": 1983,
+    "genres": [
+     "Christmas music"
+    ],
+    "d": 0.278
+   },
+   {
+    "title": "Songs to Warm the Heart",
+    "artist": "Jim Reeves",
+    "year": 1959,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.285
+   },
+   {
+    "title": "Chet Picks on the Pops",
+    "artist": "Boston Pops",
+    "year": 1969,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.285
+   },
+   {
+    "title": "The Sound of Music",
+    "artist": "various artists",
+    "year": 1965,
+    "genres": [
+     "stage and screen"
+    ],
+    "d": 0.294
+   },
+   {
+    "title": "My Fair Lady",
+    "artist": "",
+    "year": 1964,
+    "genres": [],
+    "d": 0.302
+   },
+   {
+    "title": "The Most Popular Guitar",
+    "artist": "Chet Atkins",
+    "year": 1961,
+    "genres": [
+     "country music"
+    ],
+    "d": 0.303
+   }
+  ]
+ },
+ {
+  "hole": 30,
+  "x": 2.099,
+  "y": 6.374,
+  "novelty_pct": 100.0,
+  "neighbours": [
+   {
+    "title": "Bright Yellow Bright Orange",
+    "artist": "The Go-Betweens",
+    "year": 2003,
+    "genres": [
+     "indie rock"
+    ],
+    "d": 0.243
+   },
+   {
+    "title": "Quiet Heart",
+    "artist": "The Go-Betweens",
+    "year": 2012,
+    "genres": [],
+    "d": 0.243
+   },
+   {
+    "title": "Calling from a Country Phone",
+    "artist": "Robert Forster",
+    "year": 1993,
+    "genres": [
+     "rock and roll"
+    ],
+    "d": 0.248
+   },
+   {
+    "title": "Tallulah",
+    "artist": "The Go-Betweens",
+    "year": 1987,
+    "genres": [
+     "rock and roll",
+     "indie rock"
+    ],
+    "d": 0.25
+   },
+   {
+    "title": "1978–1990",
+    "artist": "The Go-Betweens",
+    "year": 1990,
+    "genres": [
+     "alternative rock"
+    ],
+    "d": 0.252
+   },
+   {
+    "title": "Send Me a Lullaby",
+    "artist": "The Go-Betweens",
+    "year": 1981,
+    "genres": [
+     "rock and roll",
+     "indie rock"
+    ],
+    "d": 0.253
+   },
+   {
+    "title": "Warm Nights",
+    "artist": "Robert Forster",
+    "year": 1996,
+    "genres": [
+     "rock and roll"
+    ],
+    "d": 0.256
+   },
+   {
+    "title": "Her Handwriting",
+    "artist": "Trembling Blue Stars",
+    "year": 1996,
+    "genres": [],
+    "d": 0.259
+   },
+   {
+    "title": "Spring Hill Fair",
+    "artist": "The Go-Betweens",
+    "year": 1984,
+    "genres": [
+     "rock and roll",
+     "jangle pop",
+     "indie pop"
+    ],
+    "d": 0.259
+   },
+   {
+    "title": "Before Hollywood",
+    "artist": "The Go-Betweens",
+    "year": 1983,
+    "genres": [
+     "rock and roll",
+     "indie rock"
+    ],
+    "d": 0.26
+   },
+   {
+    "title": "16 Lovers Lane",
+    "artist": "The Go-Betweens",
+    "year": 1988,
+    "genres": [
+     "alternative rock",
+     "indie rock"
+    ],
+    "d": 0.26
+   },
+   {
+    "title": "Fireboy",
+    "artist": "Grant McLennan",
+    "year": 1993,
+    "genres": [
+     "alternative rock"
+    ],
+    "d": 0.261
+   }
+  ]
+ }
+]

@@ -1,6 +1,6 @@
 {
   "name": "suno-claude-skills",
-  "description": "Claude Code skills for making music with Suno: style prompts, song production, free take review and lyric timing.",
+  "description": "Claude Code skills for making music with Suno: album ideas from a music map, style prompts, song production, free take review and lyric timing.",
   "owner": {
     "name": "Pasi Pohjanjousi",
     "url": "https://github.com/pasipohjanjousi"
@@ -9,7 +9,7 @@
     {
       "name": "suno-skills",
       "source": "./",
-      "description": "Suno AI music skills: style prompts, song production, free take review, lyric timing.",
+      "description": "Suno AI music skills: album ideas, style prompts, song production, free take review, lyric timing.",
       "version": "1.0.0"
     }
   ]

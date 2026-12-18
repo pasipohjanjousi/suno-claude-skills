@@ -1,10 +1,10 @@
 {
   "name": "suno-skills",
   "version": "1.0.0",
-  "description": "Agent skills for Suno AI music through the Suno MCP: style prompts without artist names, song generation with credit quotes, a free take review, and exact lyric timing for lyric videos.",
+  "description": "Agent skills for Suno AI music through the Suno MCP: album ideas from gaps in a map of 102,000 albums, style prompts without artist names, song generation with credit quotes, a free take review, and exact lyric timing for lyric videos.",
   "author": { "name": "Pasi Pohjanjousi", "url": "https://github.com/pasipohjanjousi" },
   "homepage": "https://github.com/pasipohjanjousi/suno-claude-skills",
   "repository": "https://github.com/pasipohjanjousi/suno-claude-skills",
   "license": "MIT",
-  "keywords": ["suno", "suno-ai", "suno-mcp", "ai-music", "music-production", "prompt-engineering", "lyric-video", "agent-skills"]
+  "keywords": ["suno", "music-discovery", "album-ideas", "suno-ai", "suno-mcp", "ai-music", "music-production", "prompt-engineering", "lyric-video", "agent-skills"]
 }

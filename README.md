@@ -1,7 +1,8 @@
 # Suno skills for Claude Code
 
-Four Claude Code agent skills for making AI music with Suno through the official Suno MCP server: style prompts without artist names, song generation with credit quotes, a free take review before you listen, and exact lyric timing for lyric videos. They cover the whole loop:
+Five Claude Code agent skills for making AI music with Suno through the official Suno MCP server: album ideas from the gaps in a map of 102,000 albums, style prompts without artist names, song generation with credit quotes, a free take review before you listen, and exact lyric timing for lyric videos. They cover the whole loop:
 
+0. **Idea** · find an album nobody has made yet, from a hole in the music map.
 1. **Style** · turn a reference ("make it sound like that record") into a Suno style prompt.
 2. **Generate** · make takes with the arrangement written into the script, and quote the credit cost first.
 3. **Review** · check every take against its brief for free before you listen.
@@ -15,6 +16,7 @@ They grew out of producing several albums with Suno in Claude Code, one generati
 
 | Skill | What it does | Costs |
 |---|---|---|
+| [music-gap-finder](skills/music-gap-finder/SKILL.md) | Finds holes in a map of 102,000 albums (placed by their Wikipedia descriptions) and turns one into an album concept: what it blends, what it must not copy, a working title and a sound line. Data included, standard-library Python | free |
 | [suno-prompt-mechanic](skills/suno-prompt-mechanic/SKILL.md) | Researches a reference record, genre or blend and writes a 300–600 character style prompt with no artist names, an Exclude list, section cues and slider settings. Ships with 387 genre guides and 11,000 name-free artist styles | free (web research) |
 | [suno-song-production](skills/suno-song-production/SKILL.md) | Plans and generates takes: model, controls, structure scripts with tension → release → ending, Replace Section to fix a weak peak, covers, extends, Max Mode rules | Suno credits, always quoted first |
 | [suno-take-review](skills/suno-take-review/SKILL.md) | Pre-screens every take with Suno's free analysis and one listen check: BPM, key, must-hear instruments, artefacts, ending, hook and wow scores, in one table | free |
@@ -61,6 +63,9 @@ Claude Code loads them on the next start. Use them in plain words: "write a Suno
 ## How they work together
 
 ```
+music map hole ──► music-gap-finder ──► album concept + sound line
+                                            │
+                                            ▼
 reference ──► suno-prompt-mechanic ──► style + Exclude + section cues
                                             │
                                             ▼
@@ -95,6 +100,8 @@ plan + credit quote ──► suno-song-production ──► takes
 ## Data credits
 
 The prompt mechanic bundles free data from [psihovnet/promptone](https://github.com/psihovnet/promptone) (CC0), [Ido108/suno-artist-to-style](https://github.com/Ido108/suno-artist-to-style) (MIT), [bitwize-music-studio/claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills) (CC0) and [MusicBrainz](https://musicbrainz.org) (CC0). Its method follows Bill Padley's Audio Prompt Mechanic. Details: [SOURCES.md](skills/suno-prompt-mechanic/data/SOURCES.md).
+
+The gap finder's album facts come from [Wikidata](https://www.wikidata.org) (CC0). Map positions are derived from Wikipedia descriptions; no Wikipedia text ships. Details: [SOURCES.md](skills/music-gap-finder/data/SOURCES.md).
 
 ## Licence
 

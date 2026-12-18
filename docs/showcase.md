@@ -64,6 +64,20 @@ Request → research notes → style prompt (no artist names) → the take.
 
 `<request>` → `<style prompt>` → `<Suno link>`
 
+## 6. From a hole in the map to a released album
+
+**Skill:** music-gap-finder · **Cost:** free
+
+`gaps.py near "Suns of Arqa"` lands next to hole #5. Its neighbours are 1980s raga dub (Suns of Arqa), reggae (UB40, Eddy Grant) and dub (Easy Star All-Stars): nobody had made an instrumental adventure album out of that corner.
+
+The concept from that hole:
+- **Blended from:** raga dub + drum and bass
+- **Leans toward:** Pacific reggae, dub
+- **Must not copy:** Suns of Arqa, *Revenge of the Mozabites*
+- **Idea:** a quest that goes east: sitar and tabla riffs over dub bass, levels that switch to drum-and-bass speed in the boss fights, the monsoon as the final boss
+
+It became **The Monsoon Coin** by North Arrow feat. Null Island: [Spotify](https://open.spotify.com/album/7dsNFeirhuB3ZZjdorFvYM) · [Monsoon Rite on YouTube](https://www.youtube.com/watch?v=xumUGbAoIrI). Null Island, a whole artist, grew out of other holes in the same map.
+
 ## Find the music
 
 - **Spotify:** [Pohjakosketus](https://open.spotify.com/artist/3v5FYTeavOqPXa5Tkf4SMY), all artists in one profile
