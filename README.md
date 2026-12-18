@@ -33,7 +33,20 @@ They grew out of producing several albums with Suno in Claude Code, one generati
 
 ## Install
 
-Copy the folders in `skills/` into your skills folder:
+**As a plugin** (Claude Code 2.1.275 or later), one line in Claude Code:
+
+```
+/plugin install suno-skills --marketplace pasipohjanjousi/suno-claude-skills
+```
+
+On older versions, add the marketplace first, then install:
+
+```
+/plugin marketplace add pasipohjanjousi/suno-claude-skills
+/plugin install suno-skills@suno-claude-skills
+```
+
+**Or by hand:** copy the folders in `skills/` into your skills folder:
 
 ```
 # macOS / Linux
