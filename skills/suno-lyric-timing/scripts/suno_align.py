@@ -57,8 +57,9 @@ def suno_words(toks):
                 continue
             if first and words and not text[:1].isspace():
                 words[-1][0] += p                       # glue a sub-word piece to the word before
-                words[-1][2] = e
-                words[-1][5] = s
+                if norm(p):                             # bare punctuation (", come") must not stretch the word to the token's end
+                    words[-1][2] = e
+                    words[-1][5] = s
             else:
                 words.append([p, s if tag_start is None else min(s, tag_start), e, True, tag_start is not None, s])
                 tag_start = None                          # the tag's span is where this word is really sung
@@ -206,6 +207,8 @@ def selftest():
     assert out[1][0] == 18.3 and out[2][0] == 19.5 and known == total and not flags, (out, flags)
     assert short_path([[1, 2], [3, 4], [5, 6]], lyric_lines(md))[2] == [5.0, 6.0, "Bring your coat"]
     assert short_path([("x", 1.0, 2.0)], lyric_lines(md)) is None
+    sw = suno_words([("Grand", 117.97, 118.73), (" open", 118.74, 118.82), ("ing", 118.82, 119.38), (", come", 120.29, 120.46)])
+    assert sw[1][0] == "opening," and sw[1][1] == 118.74, sw          # a comma packed with the next word must not stretch "opening"
     try: short_path([[1, 2]], lyric_lines(md)); raise SystemExit("line-count check missing")
     except AssertionError: pass
     print("selftest ok")
